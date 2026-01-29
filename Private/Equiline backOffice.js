@@ -32,8 +32,6 @@ loadProd()
 
 
 
-
-
 //EVENT LISTENER
 
 applyBtn.addEventListener('click', async (event) => {
